@@ -3,13 +3,6 @@
     "main": {
       "type": "main-product",
       "blocks": {
-        "vendor": {
-          "type": "text",
-          "settings": {
-            "text": "{{ product.vendor }}",
-            "text_style": "uppercase"
-          }
-        },
         "title": {
           "type": "title",
           "settings": {
@@ -24,7 +17,7 @@
           "type": "variant_picker",
           "settings": {
             "picker_type": "button",
-            "swatch_shape": "circle"
+            "swatch_shape": "none"
           }
         },
         "custom_field_7RBDEa": {
@@ -34,6 +27,7 @@
         },
         "quantity_selector": {
           "type": "quantity_selector",
+          "disabled": true,
           "settings": {
           }
         },
@@ -42,6 +36,26 @@
           "settings": {
             "show_dynamic_checkout": true,
             "show_gift_card_recipient": true
+          }
+        },
+        "offer_block_bxGLxJ": {
+          "type": "offer_block",
+          "settings": {
+            "offer_code1": "FLAT200",
+            "offer_details1": "<p>Valid on orders above Rs. 1799<\/p>",
+            "offer_code2": "FLAT300",
+            "offer_details2": "<p>Valid on orders above Rs. 2700<\/p>",
+            "offer_code3": "COMBO50",
+            "offer_details3": "<p>Buy 2 get 3rd at 50% OFF<\/p>",
+            "offer_code4": "LOVE",
+            "offer_details4": "<p>15% OFF above Rs. 3500<\/p>"
+          }
+        },
+        "vendor": {
+          "type": "text",
+          "settings": {
+            "text": "<strong>Description<\/strong>",
+            "text_style": "body"
           }
         },
         "description": {
@@ -57,28 +71,29 @@
         }
       },
       "block_order": [
-        "vendor",
         "title",
         "price",
         "variant_picker",
         "custom_field_7RBDEa",
         "quantity_selector",
         "buy_buttons",
+        "offer_block_bxGLxJ",
+        "vendor",
         "description",
         "share"
       ],
       "settings": {
         "enable_sticky_info": true,
         "color_scheme": "scheme-1",
-        "media_size": "large",
-        "constrain_to_viewport": true,
+        "media_size": "medium",
+        "constrain_to_viewport": false,
         "media_fit": "contain",
-        "gallery_layout": "stacked",
+        "gallery_layout": "thumbnail_slider",
         "media_position": "left",
-        "image_zoom": "lightbox",
-        "mobile_thumbnails": "hide",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
         "hide_variants": true,
-        "enable_video_looping": false,
+        "enable_video_looping": true,
         "padding_top": 36,
         "padding_bottom": 12
       }

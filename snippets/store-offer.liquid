@@ -1,0 +1,165 @@
+<style>
+    special-offers::-webkit-scrollbar{
+        height: 5px;
+    }
+    special-offers::-webkit-scrollbar-track{
+        background: #d4d4d4;
+    }
+    special-offers::-webkit-scrollbar-thumb {
+        background:linear-gradient(90deg,#f7d379,#e9be65 13.02%,#f5e580 23.44%,#c89447 38.8%,#dcab57 46.06%,#d6a453 54.62%,#f7d87b 63.95%,#a57331 73.55%,#c18d42 83.41%,#c08a41);; 
+    }
+    special-offers {
+    display: flex;
+    overflow-x: auto;
+    gap: 1.2rem;
+    padding-right: 1vw;
+    margin-bottom: 0!important; 
+    overflow-y: hidden; 
+}
+
+.special_offers_label {
+    font-size: 1.7rem;
+    font-style: italic;
+    border-bottom: 1px solid #eaeaea;
+    margin-top: .3rem
+}
+
+special-offers .copied {
+    opacity: 0;
+    font-size: 1.3rem;
+    text-align: center;
+    font-weight: 600;
+    line-height: 1.5rem;
+    margin-top: .4rem
+}
+.offer {
+    width: 27.43%;
+    min-width: 27.43%;
+    margin-bottom: 10px ;
+}
+
+.offer_box {
+    border: .66px solid #414042;
+    flex-shrink: 0;
+    padding: 1.8rem 1.4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #414042;
+    cursor: pointer;
+    text-align: center
+}
+
+.offer_box svg {
+    height: 2rem
+}
+
+.mbk-offer {
+    width: 50%!important;
+    min-width: 50%!important
+}
+
+.offer p {
+    margin: 0;
+    font-size: 1.3rem
+}
+
+.offer h4 {
+    margin: 0;
+    font-weight: 600
+}
+.offer_box > div{
+    background-color: #ffff;
+}
+
+.offer_text{
+    font-size: 16px;
+    /* background:-webkit-linear-gradient(90deg,#f7d379,#e9be65 13.02%,#f5e580 23.44%,#c89447 38.8%,#dcab57 46.06%,#d6a453 54.62%,#f7d87b 63.95%,#a57331 73.55%,#c18d42 83.41%,#c08a41);;  */
+  /* background: -webkit-linear-gradient(#eee, #333); */
+  /* -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent; */
+  font-weight: bold;
+  color: brown;
+}
+@media screen and (max-width: 767px) {
+  .offer {
+    width: 40%;
+    min-width: 40%;
+  }
+}
+</style>
+<div class="offer_text">
+    {% comment %} {% render 'icon-offer' %} {% endcomment %}
+    OFFERS FOR YOU
+</div>
+<special-offers>     
+    {% for i in (1..4) %}
+           {% capture offer_code %}offer_code{{i}}{% endcapture %} 
+           {% capture offer_details %}offer_details{{i}}{% endcapture %}
+           {% if block.settings[offer_details] != blank %} 
+            <div class="offer" data-code="{{ block.settings[offer_code] }}">
+                <div class="offer_box" style="border: 0.66px solid rgb(65, 64, 66);">
+                    <div >
+                        <h4>{{ block.settings[offer_code] }}</h4>
+                        <p>{{ block.settings[offer_details]}}</p>
+                    </div>
+                </div>
+                <div class="copied" style="opacity: 0;">Copied!</div>
+              </div>
+           {% endif %}
+    {% endfor %}
+    {% comment %} {% if  block.settings.offer_code1 != blank %}
+        <div class="offer" data-code=" block.settings[offer_details] ">
+          <div class="offer_box" style="border: 0.66px solid rgb(233, 113, 139);">
+            <h4>{{  block.settings.offer_code1}}</h4>
+            <p>{{ block.settings.offer_details1}}</p>
+          </div>
+          <div class="copied" style="opacity: 1;">Copied!</div>
+        </div>
+    {% endif %}
+<div class="offer" data-code="{{  block.settings.offer_code2}}">
+  <div class="offer_box" style="border: 0.66px solid rgb(65, 64, 66);">
+    <h4>{{  block.settings.offer_code2}}</h4>
+    <p>{{ block.settings.offer_details2}}</p>
+  </div>
+  <div class="copied" style="opacity: 0;">Copied!</div>
+</div>
+<div class="offer" data-code="{{  block.settings.offer_code3 }}">
+  <div class="offer_box" style="border: 0.66px solid rgb(65, 64, 66);">
+    <h4>{{  block.settings.offer_code3 }}</h4>
+    <p>{{ block.settings.offer_details3}}</p>
+  </div>
+  <div class="copied" style="opacity: 0;">Copied!</div>
+</div>
+<div class="offer" data-code="{{  block.settings.offer_code4}}">
+  <div class="offer_box" style="border: 0.66px solid rgb(65, 64, 66);">
+    <h4>{{  block.settings.offer_code4}}</h4>
+    <p>{{ block.settings.offer_details4}}</p>
+  </div>
+  <div class="copied" style="opacity: 0;">Copied!</div>
+</div> {% endcomment %}
+</special-offers>
+<script>
+class SpecialOffers extends HTMLElement {
+ constructor() {
+super(),
+this.codes = this.querySelectorAll(".offer"),
+this.copies = this.querySelectorAll(".copied"),
+this.codes.forEach(e => {
+    e.addEventListener("click", this.copyCode.bind(this))
+}
+)
+}
+copyCode(e) {
+const o = e.target.closest(".offer")
+  , t = o.dataset.code;
+this.codes.forEach(e => e.querySelector(".offer_box").style.border = "0.66px solid #414042"),
+t && navigator.clipboard.writeText(t),
+this.copies.forEach(e => e.style.opacity = 0),
+o.querySelector(".copied") && (o.querySelector(".copied").style.opacity = 1,
+o.querySelector(".offer_box").style.border = "0.66px solid #e9b571")
+}
+}
+customElements.get("special-offers") || customElements.define("special-offers", SpecialOffers);
+
+</script>

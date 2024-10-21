@@ -1,9 +1,5 @@
 
-<label for="name">Enter name</label>
-<input type="text" clas="" name="properties[name]" required id="name_text" onchange="mytext(this)">
-<script>
-function mytext(e){
-    let elemt = e.parentElement.parentElement.previousElementSibling.querySelector('slider-component modal-opener [data-product-media]');
-    elemt.insertAdjacentHTML('beforeend', `<span>${e.value}</span>`);
-}
-</script>
+<div class="block__custom-field">
+    <label for="name">Enter name</label>
+    <input placeholder="Max 10 characters" type="text" clas="" name="properties[name]" required id="name_text" maxlength="10">
+</div>

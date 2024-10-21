@@ -179,6 +179,8 @@ product-info {
 
 .product-form__input .form__label {
   padding-left: 0;
+  font-weight: 600;
+  font-size: 16px;
 }
 
 .product-form__input .select {
@@ -364,7 +366,10 @@ a.product__text {
 }
 
 .product-form__buttons {
-  max-width: 44rem;
+  max-width: 100%;
+  display: flex;
+  width: 100%;
+  gap: 10px;
 }
 
 .product--no-media .product__info-container > modal-opener {

@@ -209,6 +209,8 @@
                 </p>
               {%- when 'custom_liquid' -%}
                 {{ block.settings.custom_liquid }}
+               {% when 'offer_block' %}
+                {% render 'store-offer', block: block %}
               {%- when 'collapsible_tab' -%}
                 <div class="product__accordion accordion quick-add-hidden" {{ block.shopify_attributes }}>
                   <details id="Details-{{ block.id }}-{{ section.id }}">
@@ -962,6 +964,52 @@
         }
       ]
     },
+    {
+      "type":"offer_block",
+      "name": "Offer",
+      "settings": [
+        {
+          "type":"text",
+          "id":"offer_code1",
+          "label": "Offer code 1"
+        },
+        {
+          "type":"richtext",
+          "id":"offer_details1",
+          "label":"Offer details 1"
+        },
+        {
+          "type":"text",
+          "id":"offer_code2",
+          "label": "Offer code 2"
+        },
+        {
+          "type":"richtext",
+          "id":"offer_details2",
+          "label":"Offer details 2"
+        },
+        {
+          "type":"text",
+          "id":"offer_code3",
+          "label": "Offer code3"
+        },
+        {
+          "type":"richtext",
+          "id":"offer_details3",
+          "label":"Offer details 3"
+        },
+        {
+          "type":"text",
+          "id":"offer_code4",
+          "label": "Offer code 4"
+        },
+        {
+          "type":"richtext",
+          "id":"offer_details4",
+          "label":"Offer details 4"
+        }
+      ]
+    },  
     {
       "type": "collapsible_tab",
       "name": "t:sections.main-product.blocks.collapsible_tab.name",
