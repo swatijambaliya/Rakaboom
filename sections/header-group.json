@@ -8,16 +8,24 @@
         "announcement-bar-0": {
           "type": "announcement",
           "settings": {
-            "text": "Welcome to our store",
+            "text": "💖 You name it. We make it. 💖",
+            "link": ""
+          }
+        },
+        "announcement_p4xzWc": {
+          "type": "announcement",
+          "settings": {
+            "text": "Trusted By 64000+ Customers",
             "link": ""
           }
         }
       },
       "block_order": [
-        "announcement-bar-0"
+        "announcement-bar-0",
+        "announcement_p4xzWc"
       ],
       "settings": {
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-2",
         "show_line_separator": true,
         "show_social": false,
         "auto_rotate": false,

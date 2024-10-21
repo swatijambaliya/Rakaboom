@@ -1,42 +1,98 @@
 {
   "sections": {
-    "image_banner": {
-      "type": "image-banner",
+    "slideshow_JVWq6P": {
+      "type": "slideshow",
       "blocks": {
-        "heading": {
-          "type": "heading",
+        "slide_nc4cKa": {
+          "type": "slide",
           "settings": {
-            "heading": "Browse our latest products",
-            "heading_size": "h0"
+            "image": "shopify:\/\/shop_images\/woman-showcasing-jewelry-her-hands_1400-22.jpg",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "",
+            "text_alignment_mobile": "center"
           }
         },
-        "button": {
-          "type": "buttons",
+        "slide_WYwHRR": {
+          "type": "slide",
           "settings": {
-            "button_label_1": "Shop all",
-            "button_link_1": "shopify:\/\/collections\/all",
-            "button_style_secondary_1": true,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
+            "image": "shopify:\/\/shop_images\/luxury-gold-jewelery.jpg",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "",
+            "text_alignment_mobile": "center"
           }
         }
       },
       "block_order": [
-        "heading",
-        "button"
+        "slide_nc4cKa",
+        "slide_WYwHRR"
       ],
       "settings": {
-        "image_overlay_opacity": 40,
-        "image_height": "large",
-        "desktop_content_position": "bottom-center",
-        "show_text_box": false,
+        "layout": "full_bleed",
+        "slide_height": "medium",
+        "slider_visual": "counter",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
         "image_behavior": "none",
-        "desktop_content_alignment": "center",
-        "color_scheme": "scheme-3",
-        "mobile_content_alignment": "center",
-        "stack_images_on_mobile": false,
-        "show_text_below": false
+        "show_text_below": true,
+        "accessibility_info": "Slideshow about our brand"
+      }
+    },
+    "collection_list_XCh7Ry": {
+      "type": "collection-list",
+      "blocks": {
+        "featured_collection_mmiixt": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "engraved-charm-heart-necklace"
+          }
+        },
+        "featured_collection_CfcCTm": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "customize-name-necklace"
+          }
+        },
+        "featured_collection_nztbLN": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "personalized-bracelet-for-men"
+          }
+        }
+      },
+      "block_order": [
+        "featured_collection_mmiixt",
+        "featured_collection_CfcCTm",
+        "featured_collection_nztbLN"
+      ],
+      "settings": {
+        "title": "SHOP PERSONALIZED",
+        "heading_size": "h2",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "",
+        "show_view_all": false,
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
       }
     },
     "featured_collection": {
@@ -50,12 +106,11 @@
         "collection": "all",
         "products_to_show": 8,
         "columns_desktop": 4,
-        "color_scheme": "scheme-1",
         "full_width": false,
         "show_view_all": true,
         "view_all_style": "solid",
         "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
+        "color_scheme": "scheme-1",
         "image_ratio": "adapt",
         "image_shape": "default",
         "show_secondary_image": true,
@@ -63,13 +118,309 @@
         "show_rating": false,
         "quick_add": "none",
         "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "multirow_e46pmA": {
+      "type": "multirow",
+      "blocks": {
+        "row_6KAzGc": {
+          "type": "row",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/bright-silver-pendant-background-elegance-precious.jpg",
+            "caption": "",
+            "heading": "WELCOME TO RAKABOOk JEWELS",
+            "text": "<p>Our <strong>brand <\/strong>is a rising star in the entrepreneurial business. When our founder started, his passion for entrepreneurship led him to find the best way to share these products with the world. Thanks to this vision, now My<strong> RAKABOOK JEWELS<\/strong> can offer you the world's trendiest jewelry that can express, inspire while adding a fashion statement.<\/p>",
+            "button_label": "About Ua",
+            "button_link": ""
+          }
+        }
+      },
+      "block_order": [
+        "row_6KAzGc"
+      ],
+      "settings": {
+        "image_height": "medium",
+        "desktop_image_width": "medium",
+        "heading_size": "h1",
+        "text_style": "body",
+        "button_style": "secondary",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "image_layout": "alternate-left",
+        "section_color_scheme": "",
+        "row_color_scheme": "scheme-2",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_jb3WqV": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_KkXR4Y": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Him_1_-min_ac277476-2d9e-4b01-bb41-6fc7daa29a44.jpg",
+            "title": "",
+            "text": "",
+            "imgurl": "shopify:\/\/collections\/him",
+            "link_label": "",
+            "link": "shopify:\/\/collections\/him"
+          }
+        },
+        "column_VpKPNi": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Her_1_-min_23a6de8f-731f-4c59-9ce9-a490741eabf3.jpg",
+            "title": "",
+            "text": "",
+            "imgurl": "shopify:\/\/collections\/her",
+            "link_label": "",
+            "link": "shopify:\/\/collections\/her"
+          }
+        }
+      },
+      "block_order": [
+        "column_KkXR4Y",
+        "column_VpKPNi"
+      ],
+      "custom_css": [
+
+      ],
+      "settings": {
+        "title": "Choose by Recipient",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 2,
+        "column_alignment": "center",
+        "background_style": "none",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-5",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_eJwAGA": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_Jn3cAa": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
+            "title": "",
+            "text": "",
+            "imgurl": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_pzrPpC": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
+            "title": "",
+            "text": "",
+            "imgurl": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_itpwtV": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
+            "title": "",
+            "text": "",
+            "imgurl": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_DxfwMY": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
+            "title": "",
+            "text": "",
+            "imgurl": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_Jn3cAa",
+        "column_pzrPpC",
+        "column_itpwtV",
+        "column_DxfwMY"
+      ],
+      "custom_css": [
+        ".multicolumn-card {background: unset;}"
+      ],
+      "settings": {
+        "title": "SHOP BY PRICE",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_gGaYqn": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
+        "padding_top": 44,
+        "padding_bottom": 36
+      }
+    },
+    "multicolumn_F6cUj6": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_MNPrbf": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Diwali_1_-min.webp",
+            "title": "",
+            "text": "",
+            "imgurl": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_Vap4fb": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Anniversary_1_-min_638bcfb8-72a8-46b6-8dec-294df82d84bc.webp",
+            "title": "",
+            "text": "",
+            "imgurl": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_eztdXw": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Birthday_1_-min_742177db-2b0c-471c-ab94-346c6b3cd00d.webp",
+            "title": "",
+            "text": "",
+            "imgurl": "",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "column_X76JAF": {
+          "type": "column",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Most_Gifted_1_-min_39e86c1d-f098-4cae-87a2-6522b3de8d70.webp",
+            "title": "",
+            "text": "",
+            "imgurl": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_MNPrbf",
+        "column_Vap4fb",
+        "column_eztdXw",
+        "column_X76JAF"
+      ],
+      "custom_css": [
+        ".multicolumn-card {background: unset;}"
+      ],
+      "settings": {
+        "title": "Important things for you",
+        "heading_size": "h2",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 4,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "",
+        "button_link": "",
+        "color_scheme": "scheme-5",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "featured_collection_J3VdYx": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Featured products",
+        "heading_size": "h2",
+        "description": "",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "color_scheme": "scheme-1",
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "swipe_on_mobile": false,
         "padding_top": 44,
         "padding_bottom": 36
       }
     }
   },
   "order": [
-    "image_banner",
-    "featured_collection"
+    "slideshow_JVWq6P",
+    "collection_list_XCh7Ry",
+    "featured_collection",
+    "multirow_e46pmA",
+    "multicolumn_jb3WqV",
+    "multicolumn_eJwAGA",
+    "featured_collection_gGaYqn",
+    "multicolumn_F6cUj6",
+    "featured_collection_J3VdYx"
   ]
 }
