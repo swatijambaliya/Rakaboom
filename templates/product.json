@@ -27,6 +27,11 @@
             "swatch_shape": "circle"
           }
         },
+        "custom_field_7RBDEa": {
+          "type": "custom_field",
+          "settings": {
+          }
+        },
         "quantity_selector": {
           "type": "quantity_selector",
           "settings": {
@@ -56,6 +61,7 @@
         "title",
         "price",
         "variant_picker",
+        "custom_field_7RBDEa",
         "quantity_selector",
         "buy_buttons",
         "description",

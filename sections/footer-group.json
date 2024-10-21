@@ -4,14 +4,51 @@
   "sections": {
     "footer": {
       "type": "footer",
+      "blocks": {
+        "image_MJX4aw": {
+          "type": "image",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/11-2-480x480.webp",
+            "image_width": 190,
+            "alignment": "center"
+          }
+        },
+        "link_list_ywaefT": {
+          "type": "link_list",
+          "settings": {
+            "heading": "<strong>Quick links<\/strong>",
+            "menu": "footer"
+          }
+        },
+        "link_list_LCbbEp": {
+          "type": "link_list",
+          "settings": {
+            "heading": "<strong>Info<\/strong>",
+            "menu": "footer"
+          }
+        },
+        "text_4JaRrh": {
+          "type": "text",
+          "settings": {
+            "heading": "<strong>Contact us<\/strong>",
+            "subtext": "<p><strong>Whatsapp : <\/strong>91+ 00000 00000<\/p><p><strong>Email :<\/strong> rakaboom@gmail.com<\/p><p><strong>Address : <\/strong>Third Floor, Magnum Vista, Raghuvanahalli, Bangalore 560062<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "image_MJX4aw",
+        "link_list_ywaefT",
+        "link_list_LCbbEp",
+        "text_4JaRrh"
+      ],
       "settings": {
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-31cd0aa3-d985-4fa9-9c05-a4a23102c04b",
         "newsletter_enable": true,
         "newsletter_heading": "Subscribe to our emails",
         "enable_follow_on_shop": true,
         "show_social": true,
-        "enable_country_selector": true,
-        "enable_language_selector": true,
+        "enable_country_selector": false,
+        "enable_language_selector": false,
         "payment_enable": true,
         "show_policy": true,
         "margin_top": 0,

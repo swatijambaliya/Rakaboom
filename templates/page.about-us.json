@@ -1,0 +1,228 @@
+{
+  "sections": {
+    "main": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "padding_top": 28,
+        "padding_bottom": 28
+      }
+    },
+    "image_with_text_KVYVGm": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_VxGwii": {
+          "type": "heading",
+          "settings": {
+            "heading": "Rated #1 Gift",
+            "heading_size": "h1"
+          }
+        },
+        "text_NKHiXK": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Welcome to our website, where we offer a beautiful and unique collection of personalized name jewellery. Our mission is to provide you with a one-of-a-kind piece of jewellery that is as special and unique as you are.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "button_jqP8gU": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_VxGwii",
+        "text_NKHiXK",
+        "button_jqP8gU"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/2_2.jpg",
+        "height": "adapt",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "middle",
+        "desktop_content_alignment": "left",
+        "content_layout": "overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "rich_text_7DU4de": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_nCztxx": {
+          "type": "heading",
+          "settings": {
+            "heading": "About Us",
+            "heading_size": "h2"
+          }
+        },
+        "text_gCGi9j": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.<\/p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_nCztxx",
+        "text_gCGi9j"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
+    },
+    "image_with_text_zVMWcg": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_9z9zxG": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Story",
+            "heading_size": "h1"
+          }
+        },
+        "text_jPJTre": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At our website, we understand that jewellery is more than just an accessory – it's a reflection of your personal style and a way to express your individuality. That's why we offer a wide variety of personalized name jewellery, including necklaces, bracelets, earrings, and more. Each piece is custom-made to your specifications, ensuring that your jewellery is truly one-of-a-kind.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "button_hhMmcU": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_9z9zxG",
+        "text_jPJTre",
+        "button_hhMmcU"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/11-2-480x480.webp",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "image_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_with_text_C8aUmG": {
+      "type": "image-with-text",
+      "blocks": {
+        "heading_tK3GwV": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Legacy",
+            "heading_size": "h1"
+          }
+        },
+        "text_G7P6eD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At our website, we understand that jewellery is more than just an accessory – it's a reflection of your personal style and a way to express your individuality. That's why we offer a wide variety of personalized name jewellery, including necklaces, bracelets, earrings, and more. Each piece is custom-made to your specifications, ensuring that your jewellery is truly one-of-a-kind.<\/p>",
+            "text_style": "body"
+          }
+        },
+        "button_xmPQXR": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "button_label": "Button label",
+            "button_link": "",
+            "button_style_secondary": false
+          }
+        }
+      },
+      "block_order": [
+        "heading_tK3GwV",
+        "text_G7P6eD",
+        "button_xmPQXR"
+      ],
+      "settings": {
+        "image": "shopify:\/\/shop_images\/angel-wi3.jpg",
+        "height": "small",
+        "desktop_image_width": "medium",
+        "layout": "text_first",
+        "desktop_content_position": "top",
+        "desktop_content_alignment": "left",
+        "content_layout": "no-overlap",
+        "section_color_scheme": "",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "left",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "multicolumn_HmnDCw": {
+      "type": "multicolumn",
+      "blocks": {
+        "column_xQbKTE": {
+          "type": "column",
+          "settings": {
+            "title": "Free Shipping",
+            "text": "<p>Free Delivery above order of Rs. 1000.<\/p>",
+            "imgurl": "",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "column_xQbKTE"
+      ],
+      "settings": {
+        "title": "Multicolumn",
+        "heading_size": "h1",
+        "image_width": "full",
+        "image_ratio": "adapt",
+        "columns_desktop": 3,
+        "column_alignment": "left",
+        "background_style": "primary",
+        "button_label": "Button label",
+        "button_link": "",
+        "color_scheme": "",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_with_text_KVYVGm",
+    "rich_text_7DU4de",
+    "image_with_text_zVMWcg",
+    "image_with_text_C8aUmG",
+    "multicolumn_HmnDCw"
+  ]
+}
