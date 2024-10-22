@@ -92,8 +92,32 @@
       {{ input_dataset }}
     >
     <label for="{{ input_id }}">
-      {{ value -}}
-      {{ label_unavailable }}
+      {% assign value_label = value |  downcase %}
+      {% if value_label == 'gold' %}
+        <div>
+          <span class="block__variant-image">
+           <img src="https://cdn.shopify.com/s/files/1/0884/7409/1886/files/Gold.jpg?v=1729531953" alt="Gold">
+           <span>Gold</span>
+           </span>
+           </div>
+       {% elsif value_label == 'rose gold' %}
+        <div>
+          <span class="block__variant-image">
+           <img src="https://cdn.shopify.com/s/files/1/0884/7409/1886/files/Rose_Gold.jpg?v=1729531943" alt="Rose Gold">
+           <span>Rose Gold</span>
+          </span>
+        </div>
+
+        {% elsif value_label == 'silver' %}
+          <div>
+            <span class="block__variant-image">
+              <img src="https://cdn.shopify.com/s/files/1/0884/7409/1886/files/Silver.jpg?v=1729531948" alt="Silver">
+              <span>Silver</span>
+            </span>
+          </div>
+      {% endif %}
+        {% comment %} {{ value -}}
+        {{ label_unavailable }} {% endcomment %}
     </label>
   {%- elsif picker_type == 'dropdown' or picker_type == 'swatch_dropdown' -%}
     <option

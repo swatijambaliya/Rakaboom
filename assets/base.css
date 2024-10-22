@@ -414,7 +414,7 @@ blockquote {
 
 table:not([class]) {
   table-layout: fixed;
-  border-collapse: collapse;
+  /* border-collapse: collapse; */
   font-size: 1.4rem;
   border-style: hidden;
   box-shadow: 0 0 0 0.1rem rgba(var(--color-foreground), 0.2);
@@ -3594,4 +3594,103 @@ details-disclosure > details {
   100% {
     transform: translateX(100%) scaleX(0);
   }
+}
+.block__custom-field{
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.block__custom-field input{
+  padding: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.603);
+}
+div[data-product-media] span{
+  bottom: 10px !important;
+  left: 50% !important;
+  transform: translateX(-50%) !important;
+  color: #fff;
+  display: inline !important;
+  top: unset !important;
+  height: unset !important;
+  width: unset !important;
+  font-family: 'Giva Ft', sans-serif
+  ;
+}
+.block__custom-field input:focus-visible{
+  box-shadow: unset;
+  font-size: 14px;
+  outline:unset; 
+  outline-offset: unset; 
+  border: 1px solid black;
+}
+.product-form__buttons button{
+  width: 100%;
+}
+.product-form__buttons  > div{
+  width: 100%;
+}
+.block__variant-image{
+  width: 30px;
+  height: 30px;
+  display: inline-block;
+  position: relative;
+}
+.block__variant-image img{
+  width: 100%;
+}
+.product-form__input--pill input[type=radio]:checked+label{
+  border-color:  rgb(0, 0, 0);
+  background-color: unset !important;
+}
+.product-form__input--pill input[type=radio]+label{
+  padding: 5px !important;
+  line-height: 0.7;
+}
+.block__variant-image span{
+  display: none;
+  position: absolute;
+  bottom: 10px;
+  color: #000;
+  opacity: 1;
+  visibility: visible;
+  left: 0px;
+  transform: translateY(31px);
+  font-size: 10px;
+  color: white;
+  background: black;
+  padding: 3px;
+  border-radius: 3px;
+}
+
+.block__variant-image:hover span{
+  display: inline-block;
+}
+.product-form__input--pill input[type=radio]+label:hover{
+  border-color: transparent;
+}
+.product-form__input--pill input[type=radio]:checked+label > .block__variant-image {
+  border: 1px solid black;
+}
+.product-form__input--pill input[type=radio]+label:hover > .block__variant-image{
+  border: 1px solid black;
+}
+@media screen and (max-width: 768px) {
+  .block__variant-image{
+    padding: 0px;
+  }
+  .product__title h1{
+    margin-top: 10px;
+  }
+}
+.price-item--sale{
+  font-weight: bold;
+}
+.product__description  h4{
+  margin-bottom: 5px;
+}
+.product__description  p{
+  margin-top: 10px;
+}
+.icon-with-text a{
+  text-decoration: none;
 }

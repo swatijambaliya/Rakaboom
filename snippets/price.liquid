@@ -125,7 +125,10 @@
     </div>
     {%- if show_badges -%}
       <span class="badge price__badge-sale color-{{ settings.sale_badge_color_scheme }}">
-        {{ 'products.product.on_sale' | t }}
+        {% assign discount_max_price  = price |  times: 100 |  divided_by: compare_at_price %} 
+        {% assign discount_rate = 100 | minus: discount_max_price %}     
+        {{ discount_rate }}% OFF
+        {% comment %} {{ 'products.product.on_sale' | t }} {% endcomment %}
       </span>
 
       <span class="badge price__badge-sold-out color-{{ settings.sold_out_badge_color_scheme }}">
