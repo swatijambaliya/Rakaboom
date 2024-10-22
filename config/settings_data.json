@@ -1,6 +1,7 @@
 {
   "current": {
-    "logo_width": 90,
+    "logo": "shopify:\/\/shop_images\/logo_4.png",
+    "logo_width": 180,
     "type_header_font": "lato_n4",
     "heading_scale": 100,
     "type_body_font": "sans-serif",
@@ -30,7 +31,7 @@
     "inputs_radius": 0,
     "inputs_shadow_opacity": 0,
     "inputs_shadow_horizontal_offset": 0,
-    "inputs_shadow_vertical_offset": 4,
+    "inputs_shadow_vertical_offset": 0,
     "inputs_shadow_blur": 5,
     "card_style": "standard",
     "card_image_padding": 0,
@@ -148,7 +149,7 @@
       },
       "scheme-2": {
         "settings": {
-          "background": "#af8376",
+          "background": "#001f3f",
           "background_gradient": "",
           "text": "#ffffff",
           "button": "#ffffff",
@@ -170,11 +171,11 @@
       },
       "scheme-4": {
         "settings": {
-          "background": "#121212",
+          "background": "#c1910f",
           "background_gradient": "",
           "text": "#ffffff",
-          "button": "#ffffff",
-          "button_label": "#121212",
+          "button": "#af8376",
+          "button_label": "#af8376",
           "secondary_button_label": "#ffffff",
           "shadow": "#121212"
         }
@@ -192,13 +193,24 @@
       },
       "scheme-31cd0aa3-d985-4fa9-9c05-a4a23102c04b": {
         "settings": {
-          "background": "#af8376",
+          "background": "#001f3f",
           "background_gradient": "",
           "text": "#ffffff",
           "button": "#ffffff",
           "button_label": "#ffffff",
           "secondary_button_label": "#ffffff",
           "shadow": "#ffffff"
+        }
+      },
+      "scheme-57e260e1-ac57-4add-8d20-808115fceae1": {
+        "settings": {
+          "background": "#001f3f",
+          "background_gradient": "",
+          "text": "#ffffff",
+          "button": "#121212",
+          "button_label": "#ffffff",
+          "secondary_button_label": "#121212",
+          "shadow": "#121212"
         }
       }
     }

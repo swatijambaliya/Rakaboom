@@ -3,24 +3,6 @@
     "slideshow_JVWq6P": {
       "type": "slideshow",
       "blocks": {
-        "slide_nc4cKa": {
-          "type": "slide",
-          "settings": {
-            "image": "shopify:\/\/shop_images\/woman-showcasing-jewelry-her-hands_1400-22.jpg",
-            "heading": "",
-            "heading_size": "h1",
-            "subheading": "",
-            "button_label": "",
-            "link": "",
-            "button_style_secondary": false,
-            "box_align": "middle-center",
-            "show_text_box": false,
-            "text_alignment": "center",
-            "image_overlay_opacity": 0,
-            "color_scheme": "",
-            "text_alignment_mobile": "center"
-          }
-        },
         "slide_WYwHRR": {
           "type": "slide",
           "settings": {
@@ -38,11 +20,29 @@
             "color_scheme": "",
             "text_alignment_mobile": "center"
           }
+        },
+        "slide_nc4cKa": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/woman-showcasing-jewelry-her-hands_1400-22.jpg",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "",
+            "text_alignment_mobile": "center"
+          }
         }
       },
       "block_order": [
-        "slide_nc4cKa",
-        "slide_WYwHRR"
+        "slide_WYwHRR",
+        "slide_nc4cKa"
       ],
       "settings": {
         "layout": "full_bleed",
@@ -105,13 +105,13 @@
         "description_style": "body",
         "collection": "all",
         "products_to_show": 8,
-        "columns_desktop": 4,
-        "full_width": false,
+        "columns_desktop": 5,
+        "full_width": true,
         "show_view_all": true,
         "view_all_style": "solid",
         "enable_desktop_slider": false,
         "color_scheme": "scheme-1",
-        "image_ratio": "adapt",
+        "image_ratio": "square",
         "image_shape": "default",
         "show_secondary_image": true,
         "show_vendor": false,
@@ -291,7 +291,7 @@
         "description_style": "body",
         "collection": "all",
         "products_to_show": 8,
-        "columns_desktop": 4,
+        "columns_desktop": 5,
         "full_width": false,
         "show_view_all": true,
         "view_all_style": "solid",
@@ -302,7 +302,7 @@
         "show_secondary_image": true,
         "show_vendor": false,
         "show_rating": false,
-        "quick_add": "none",
+        "quick_add": "standard",
         "columns_mobile": "2",
         "swipe_on_mobile": false,
         "padding_top": 44,

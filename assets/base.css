@@ -414,7 +414,7 @@ blockquote {
 
 table:not([class]) {
   table-layout: fixed;
-  border-collapse: collapse;
+  /* border-collapse: collapse; */
   font-size: 1.4rem;
   border-style: hidden;
   box-shadow: 0 0 0 0.1rem rgba(var(--color-foreground), 0.2);
@@ -3613,6 +3613,8 @@ div[data-product-media] span{
   top: unset !important;
   height: unset !important;
   width: unset !important;
+  font-family: 'Giva Ft', sans-serif
+  ;
 }
 .block__custom-field input:focus-visible{
   box-shadow: unset;
@@ -3632,7 +3634,6 @@ div[data-product-media] span{
   height: 30px;
   display: inline-block;
   position: relative;
-  padding: 5px;
 }
 .block__variant-image img{
   width: 100%;
@@ -3683,4 +3684,13 @@ div[data-product-media] span{
 }
 .price-item--sale{
   font-weight: bold;
+}
+.product__description  h4{
+  margin-bottom: 5px;
+}
+.product__description  p{
+  margin-top: 10px;
+}
+.icon-with-text a{
+  text-decoration: none;
 }
