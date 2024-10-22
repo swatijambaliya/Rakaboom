@@ -1215,7 +1215,7 @@ button.shopify-payment-button__button--unbranded {
   justify-content: center;
   align-items: center;
   border: 0;
-  padding: 0 3rem;
+  /* padding: 0 3rem; */
   cursor: pointer;
   font: inherit;
   font-size: 1.5rem;
@@ -1265,7 +1265,7 @@ button.shopify-payment-button__button--unbranded {
 .shopify-challenge__button:hover::after,
 .customer button:hover::after,
 .shopify-payment-button__button--unbranded:hover::after {
-  --border-offset: 1.3px;
+  /* --border-offset: 1.3px; */
   box-shadow: 0 0 0 calc(var(--buttons-border-width) + var(--border-offset))
       rgba(var(--color-button-text), var(--border-opacity)),
     0 0 0 calc(var(--buttons-border-width) + 1px) rgba(var(--color-button), var(--alpha-button-background));
@@ -3600,12 +3600,15 @@ details-disclosure > details {
   flex-direction: column;
   gap: 3px;
 }
+.block__custom-field label{
+  font-weight: 600;
+}
 .block__custom-field input{
   padding: 10px;
   border: 1px solid rgba(0, 0, 0, 0.603);
 }
 div[data-product-media] span{
-  bottom: 10px !important;
+  bottom: 20px !important;
   left: 50% !important;
   transform: translateX(-50%) !important;
   color: #fff;
@@ -3613,12 +3616,14 @@ div[data-product-media] span{
   top: unset !important;
   height: unset !important;
   width: unset !important;
-  font-family: 'Giva Ft', sans-serif
-  ;
+  font-family: 'Giva Ft', sans-serif;
+  font-size: 45px;
+  font-weight: 500;
+  color: #f8e38c;
 }
 .block__custom-field input:focus-visible{
   box-shadow: unset;
-  font-size: 14px;
+  /* font-size: 14px; */
   outline:unset; 
   outline-offset: unset; 
   border: 1px solid black;
@@ -3674,6 +3679,9 @@ div[data-product-media] span{
 .product-form__input--pill input[type=radio]+label:hover > .block__variant-image{
   border: 1px solid black;
 }
+.product__title h1{
+  font-size: 25px;
+}
 @media screen and (max-width: 768px) {
   .block__variant-image{
     padding: 0px;
@@ -3683,7 +3691,8 @@ div[data-product-media] span{
   }
 }
 .price-item--sale{
-  font-weight: bold;
+  font-weight: 500;
+  font-size: 25px;
 }
 .product__description  h4{
   margin-bottom: 5px;
@@ -3693,4 +3702,16 @@ div[data-product-media] span{
 }
 .icon-with-text a{
   text-decoration: none;
+}
+.product-form__submit span{
+  font-weight: 500;
+}
+.product-form__submit .icon-truck {
+  margin-right: 10px;
+}
+.product-form__submit:hover{
+  background-color:#c1910f ;
+}
+.product-form__submit:hover::after{
+  box-shadow: 0 0 0 calc(var(--buttons-border-width) + var(--border-offset)) rgb(247 192 21), 0 0 0 calc(var(--buttons-border-width) + 1px) rgba(var(--color-button), var(--alpha-button-background)) !important;
 }
