@@ -1270,13 +1270,71 @@ if (!customElements.get('bulk-add')) {
 document.addEventListener('DOMContentLoaded', function() {
   document.querySelector('[data-product-media]').insertAdjacentHTML('beforeend',  `<span></span>`)
 });
+if(document.querySelector('body').classList.contains('product')){
+  document.querySelector('.block__custom-field input').addEventListener('keydown', function(e){
+    console.log(e)
+    document.querySelector('[data-product-media] span').innerHTML = document.querySelector('.block__custom-field input').value;
+    document.getElementById('block__input-name').value =  document.querySelector('.block__custom-field input').value;
+  })
+}
 
-document.querySelector('.block__custom-field input').addEventListener('keydown', function(e){
-  console.log(e)
-  document.querySelector('[data-product-media] span').innerHTML = document.querySelector('.block__custom-field input').value;
-  document.getElementById('block__input-name').value =  document.querySelector('.block__custom-field input').value;
-
-})
 
 
+$(document).on('click', '.yml-atc-button', function(e){
+  debugger
+  console.log("CLOICKED")
+  e.preventDefault();
+  let variant_id = $(this).data('product-id');
+  var formData = {
+      'items': [{
+          'id': variant_id,
+          'quantity': 1
+      }]
+  };
 
+  fetch(window.Shopify.routes.root + 'cart/add.js', {
+          method: 'POST',
+          async: false, 
+          headers: {
+              'Content-Type': 'application/json'
+          },
+          body: JSON.stringify(formData)
+      })
+      .then(response => {
+          if (response.ok) {
+                  console.log('cart drwaer open')
+                var cartDrawer = document.querySelector('cart-drawer');   
+                setTimeout(function() {
+                   if($('.cart-item').length > 0){
+                       cartDrawer.classList.remove('is-empty')
+                       cartDrawer.classList.add('animate', 'active')
+                       $('.drawer__footer').append(`<div id="#storePickupApp"></div>`);
+                      }
+                  }, 1000);
+                 
+                fetch(window.Shopify.routes.root + '?section_id=cart-drawer')
+                .then((response) => response.text())
+                .then((responseText) => {
+                    const cartid = 'CartDrawer';
+                    const html = new DOMParser().parseFromString(responseText, 'text/html')
+                    const destination = document.querySelector('#CartDrawer');
+                    const source = html.getElementById(cartid);
+                    if (source && destination) destination.innerHTML = source.innerHTML;                      
+                    $.ajax({
+                        url: '/?section_id=cart-icon-bubble',
+                        type: 'GET',
+                        dataType: 'html',
+                        success: function(itemcount) {
+                            $("#cart-icon-bubble").html($(itemcount).html());
+                            $(".cart-count-bubble").trigger("click");          
+                            window.loyaltylion && window.loyaltylion.ui.refresh(); 
+                        }
+                    });
+                  
+                });
+          } 
+      })
+      .catch((error) => {
+          console.error('Error:', error);
+      });
+});

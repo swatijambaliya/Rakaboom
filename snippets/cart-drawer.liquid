@@ -454,6 +454,38 @@
           <div id="CartDrawer-CartErrors" role="alert"></div>
         </form>
       </cart-drawer-items>
+      {%- if cart != empty -%}
+        <div class="cart-you-may-also-like">
+          <h3>You May Also Like</h3>
+          <div class="cart-yml-prd-list">
+              {% for product in settings.upsell.products limit: 5 %}  
+                <div class="cart-yml-prd-item">
+                  <div class="cart-yml-prd-image">
+                    <img src="{{product.featured_image |  img_url: '1024x1024'}}">
+                  </div>
+                  <div class="cart-yml-prd-details">
+                    <h4>{{  product.title}}</h4>
+                    <p>{{ product.price | money_with_currency }} <span><del>{{ product.compare_at_price | money_with_currency }}</del></span> </p>
+                  </div>
+                  <div class="cart-yml-prd-atc">
+                    <button type="button" class="yml-atc-button product-form__submit" data-product-id="{{ product.first_available_variant.id}}">
+                      Add to cart
+                     </button> 
+                    {% comment %} <form method="post" action="/cart/add" id="{{ product.first_available_variant.id}}" accept-charset="UTF-8" class="product-single__form js-product-form" enctype="multipart/form-data" data-hs-cf-bound="true">
+                    <input type="hidden" name="form_type" value="product">
+                    <input type="hidden" name="utf8" value="✓">
+                      <input type="hidden" class="" name="id" value="{{ product.first_available_variant.id}}">
+                      <button type="submit" class="yml-atc-button" data-product-id="{{ product.first_available_variant.id}}">
+                       Add to cart
+                      </button> 
+                    <input type="hidden" name="product-id" value="{{ product.first_available_variant.id}}"></form> {% endcomment %}
+                  </div>
+                </div>
+              {% endfor %}
+  
+              </div>
+        </div>
+      {% endif %}
       <div class="drawer__footer">
         {%- if settings.show_cart_note -%}
           <details id="Details-CartDrawer">

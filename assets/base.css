@@ -3715,3 +3715,92 @@ div[data-product-media] span{
 .product-form__submit:hover::after{
   box-shadow: 0 0 0 calc(var(--buttons-border-width) + var(--border-offset)) rgb(247 192 21), 0 0 0 calc(var(--buttons-border-width) + 1px) rgba(var(--color-button), var(--alpha-button-background)) !important;
 }
+#CartDrawer .button{
+  padding: 20px;
+}
+.cart-you-may-also-like {
+  border-top: solid 1px rgba(0, 0, 0, 0.1);
+}
+.cart-you-may-also-like h3 {
+  font-weight: 600;
+  font-size: 18px;
+  text-transform: capitalize;
+  margin-bottom: 25px;
+}
+.cart-yml-prd-list {
+  display: flex;
+  gap: 15px;
+  overflow-y: scroll;
+  padding-bottom: 10px;
+}
+.cart-yml-prd-item {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+.cart-yml-prd-image {
+  display: flex;
+  align-items: start;
+}
+.cart-yml-prd-details {
+  width: 100%;
+}
+.cart-yml-prd-details h4 {
+  font-weight: 500;
+  font-size: 12px;
+  margin: 0;
+  padding: 0;
+  display: block;
+  line-height: 1.4;
+}
+.cart-yml-prd-details p {
+  font-size: 16px;
+  color: #000000;
+  font-weight: 600 !important;
+  margin: 0px 0px;
+}
+.cart-yml-prd-image img {
+  border-radius: 5px;
+  width: 100%;
+}
+.cart-yml-prd-item form {
+  padding: 0px;
+}
+.cart-yml-prd-atc {
+  min-width: 118px;
+}
+.cart-yml-prd-atc button {
+  font-size: 12px;
+  margin: 0px;
+  padding: 10px 20px;
+  width: 100%;
+  background: blanchedalmond;
+        border: 0px;
+}
+.template-product .cart-yml-prd-atc form.product-single__form{
+  padding: 0;
+  border: 0;
+}
+.cart-yml-prd-details span{
+  font-size: 10px;
+}
+@media screen and (max-width: 767px) {
+  .cart-yml-prd-atc button{
+    padding: 5px 20px;
+  }
+  .cart-yml-prd-atc {
+    min-width: 110px;
+  }
+}
+#CartDrawer-Checkout{
+  background-color: #001f3f;
+}
+.cart-yml-prd-list::-webkit-scrollbar{
+  height: 5px;
+}
+.cart-yml-prd-list::-webkit-scrollbar-track{
+  background: #d4d4d4;
+}
+.cart-yml-prd-list::-webkit-scrollbar-thumb {
+  background:linear-gradient(90deg,#f7d379,#e9be65 13.02%,#f5e580 23.44%,#c89447 38.8%,#dcab57 46.06%,#d6a453 54.62%,#f7d87b 63.95%,#a57331 73.55%,#c18d42 83.41%,#c08a41);; 
+}
