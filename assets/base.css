@@ -3760,7 +3760,7 @@ div[data-product-media] span{
   margin: 0px 0px;
 }
 .cart-yml-prd-image img {
-  border-radius: 5px;
+  /* border-radius: 5px; */
   width: 100%;
 }
 .cart-yml-prd-item form {

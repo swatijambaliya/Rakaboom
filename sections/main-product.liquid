@@ -466,9 +466,12 @@
               {%- when 'variant_picker' -%}
                 {% render 'product-variant-picker', product: product, block: block, product_form_id: product_form_id %}
 
+              
                 {% when 'custom_field' %}
-               
-                  {% render 'custom-field', block: block %} 
+                  {% assign product_type = product.type |  downcase %}
+                    {% if product_type == 'necklace' or product_type == 'neclace and pendant' or product_type == 'pendant' %}
+                      {% render 'custom-field', block: block %} 
+                  {% endif %}
 
               {%- when 'buy_buttons' -%}
                 {%- render 'buy-buttons',
