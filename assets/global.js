@@ -1268,20 +1268,17 @@ if (!customElements.get('bulk-add')) {
   customElements.define('bulk-add', BulkAdd);
 }
 document.addEventListener('DOMContentLoaded', function() {
-  document.querySelector('[data-product-media]').insertAdjacentHTML('beforeend',  `<span></span>`)
+  if(document.querySelector('body').classList.contains('product')){
+    document.querySelector('.block__custom-field input').addEventListener('keydown', function(e){
+      console.log(e)
+      document.querySelector('[data-product-media] span').innerHTML = document.querySelector('.block__custom-field input').value;
+      document.getElementById('block__input-name').value =  document.querySelector('.block__custom-field input').value;
+    })
+  }
 });
-if(document.querySelector('body').classList.contains('product')){
-  document.querySelector('.block__custom-field input').addEventListener('keydown', function(e){
-    console.log(e)
-    document.querySelector('[data-product-media] span').innerHTML = document.querySelector('.block__custom-field input').value;
-    document.getElementById('block__input-name').value =  document.querySelector('.block__custom-field input').value;
-  })
-}
-
 
 
 $(document).on('click', '.yml-atc-button', function(e){
-  debugger
   console.log("CLOICKED")
   e.preventDefault();
   let variant_id = $(this).data('product-id');
@@ -1308,7 +1305,6 @@ $(document).on('click', '.yml-atc-button', function(e){
                    if($('.cart-item').length > 0){
                        cartDrawer.classList.remove('is-empty')
                        cartDrawer.classList.add('animate', 'active')
-                       $('.drawer__footer').append(`<div id="#storePickupApp"></div>`);
                       }
                   }, 1000);
                  

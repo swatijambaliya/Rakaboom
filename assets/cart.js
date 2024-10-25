@@ -23,6 +23,8 @@ class CartItems extends HTMLElement {
     }, ON_CHANGE_DEBOUNCE_TIMER);
 
     this.addEventListener('change', debouncedOnChange.bind(this));
+    console.log("Process END");
+    
   }
 
   cartUpdateUnsubscriber = undefined;
@@ -204,6 +206,7 @@ class CartItems extends HTMLElement {
         } else if (parsedState.item_count === 0 && cartDrawerWrapper) {
           trapFocus(cartDrawerWrapper.querySelector('.drawer__inner-empty'), cartDrawerWrapper.querySelector('a'));
         } else if (document.querySelector('.cart-item') && cartDrawerWrapper) {
+          console.log("Cart____")
           trapFocus(cartDrawerWrapper, document.querySelector('.cart-item__name'));
         }
 

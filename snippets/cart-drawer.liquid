@@ -74,6 +74,17 @@
           </span>
         </button>
       </div>
+      {% comment %} <div class="drawer-free-shipping-bar">
+        <div class="free-shipping-message">
+        <p class="active">🎉 <span style="font-weight: bold">Congrats!</span> You qualify for free shipping!</p>
+        <p class="active">Spend <span class="free-shipping-monet">$381.01</span> more to enjoy Free shipping!</p> 
+        </div>
+        <div class="block--free-shipping-bar">
+          <div class=""> 
+        
+          </div>
+        </div>
+      </div> {% endcomment %}
       <cart-drawer-items
         {% if cart == empty %}
           class=" is-empty"
@@ -469,8 +480,8 @@
                   </div>
                   <div class="cart-yml-prd-atc">
                     <button type="button" class="yml-atc-button product-form__submit" data-product-id="{{ product.first_available_variant.id}}">
-                      Add to cart
-                     </button> 
+                      ADD   
+                       </button> 
                     {% comment %} <form method="post" action="/cart/add" id="{{ product.first_available_variant.id}}" accept-charset="UTF-8" class="product-single__form js-product-form" enctype="multipart/form-data" data-hs-cf-bound="true">
                     <input type="hidden" name="form_type" value="product">
                     <input type="hidden" name="utf8" value="✓">
