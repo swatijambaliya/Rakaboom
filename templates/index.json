@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "slideshow_JVWq6P": {
@@ -6,7 +15,7 @@
         "slide_WYwHRR": {
           "type": "slide",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Desktop_Banner_2.jpg",
+            "image": "shopify://shop_images/Desktop_Banner_2.jpg",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
@@ -24,7 +33,7 @@
         "slide_nc4cKa": {
           "type": "slide",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Desktop_Banner_3.jpg",
+            "image": "shopify://shop_images/Desktop_Banner_3.jpg",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
@@ -42,7 +51,7 @@
         "slide_VdPt3e": {
           "type": "slide",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Desktop_Banner_1.jpg",
+            "image": "shopify://shop_images/Desktop_Banner_1.jpg",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
@@ -64,7 +73,7 @@
         "slide_VdPt3e"
       ],
       "custom_css": [
-        ".slideshow__slide{height:600px;}"
+        ".slideshow__slide {height: 600px;}"
       ],
       "settings": {
         "layout": "full_bleed",
@@ -151,10 +160,10 @@
         "row_6KAzGc": {
           "type": "row",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Single_Banner_-_Copy.jpg",
+            "image": "shopify://shop_images/Single_Banner_-_Copy.jpg",
             "caption": "",
             "heading": "WELCOME TO RAKABOOk JEWELS",
-            "text": "<p>Our <strong>brand <\/strong>is a rising star in the entrepreneurial business. When our founder started, his passion for entrepreneurship led him to find the best way to share these products with the world. Thanks to this vision, now My<strong> RAKABOOK JEWELS<\/strong> can offer you the world's trendiest jewelry that can express, inspire while adding a fashion statement.<\/p>",
+            "text": "<p>Our <strong>brand </strong>is a rising star in the entrepreneurial business. When our founder started, his passion for entrepreneurship led him to find the best way to share these products with the world. Thanks to this vision, now My<strong> RAKABOOK JEWELS</strong> can offer you the world's trendiest jewelry that can express, inspire while adding a fashion statement.</p>",
             "button_label": "About Ua",
             "button_link": "#"
           }
@@ -185,23 +194,23 @@
         "column_KkXR4Y": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Model_Banner_Him.jpg",
+            "image": "shopify://shop_images/Model_Banner_Him.jpg",
             "title": "",
             "text": "",
-            "imgurl": "shopify:\/\/collections\/him",
+            "imgurl": "shopify://collections/him",
             "link_label": "",
-            "link": "shopify:\/\/collections\/him"
+            "link": "shopify://collections/him"
           }
         },
         "column_VpKPNi": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Model_Banner_Her.jpg",
+            "image": "shopify://shop_images/Model_Banner_Her.jpg",
             "title": "",
             "text": "",
-            "imgurl": "shopify:\/\/collections\/her",
+            "imgurl": "shopify://collections/her",
             "link_label": "",
-            "link": "shopify:\/\/collections\/her"
+            "link": "shopify://collections/her"
           }
         }
       },
@@ -233,7 +242,7 @@
         "column_Jn3cAa": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
+            "image": "shopify://shop_images/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -244,7 +253,7 @@
         "column_pzrPpC": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
+            "image": "shopify://shop_images/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -255,7 +264,7 @@
         "column_itpwtV": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
+            "image": "shopify://shop_images/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -266,7 +275,7 @@
         "column_DxfwMY": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
+            "image": "shopify://shop_images/999_e21419a6-25e5-44c6-ad2f-b8d612a729e2.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -335,7 +344,7 @@
         "column_MNPrbf": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Collection_Banner_4Grid_1_Festival_gift.jpg",
+            "image": "shopify://shop_images/Collection_Banner_4Grid_1_Festival_gift.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -346,7 +355,7 @@
         "column_Vap4fb": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Collection_Banner_4Grid_2_Anniversary_gift.jpg",
+            "image": "shopify://shop_images/Collection_Banner_4Grid_2_Anniversary_gift.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -357,7 +366,7 @@
         "column_eztdXw": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Collection_Banner_4Grid_3_Birthday_Gift.jpg",
+            "image": "shopify://shop_images/Collection_Banner_4Grid_3_Birthday_Gift.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -368,7 +377,7 @@
         "column_X76JAF": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Collection_Banner_4Grid_4_Most_Gifted.jpg",
+            "image": "shopify://shop_images/Collection_Banner_4Grid_4_Most_Gifted.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -409,7 +418,7 @@
         "title": "Featured products",
         "heading_size": "h2",
         "description": "",
-        "show_description": false,
+        "show_description": true,
         "description_style": "body",
         "collection": "all",
         "products_to_show": 8,
