@@ -294,7 +294,7 @@
         ".multicolumn-card {background: unset;}"
       ],
       "settings": {
-        "title": "SHOP BY PRICE",
+        "title": "Shop By Price",
         "heading_size": "h2",
         "image_width": "full",
         "image_ratio": "adapt",
