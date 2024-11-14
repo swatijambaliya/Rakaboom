@@ -6,7 +6,7 @@
         "slide_WYwHRR": {
           "type": "slide",
           "settings": {
-            "image": "shopify:\/\/shop_images\/luxury-gold-jewelery.jpg",
+            "image": "shopify:\/\/shop_images\/Desktop_Banner_2.jpg",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
@@ -24,7 +24,25 @@
         "slide_nc4cKa": {
           "type": "slide",
           "settings": {
-            "image": "shopify:\/\/shop_images\/woman-showcasing-jewelry-her-hands_1400-22.jpg",
+            "image": "shopify:\/\/shop_images\/Desktop_Banner_3.jpg",
+            "heading": "",
+            "heading_size": "h1",
+            "subheading": "",
+            "button_label": "",
+            "link": "",
+            "button_style_secondary": false,
+            "box_align": "middle-center",
+            "show_text_box": false,
+            "text_alignment": "center",
+            "image_overlay_opacity": 0,
+            "color_scheme": "",
+            "text_alignment_mobile": "center"
+          }
+        },
+        "slide_VdPt3e": {
+          "type": "slide",
+          "settings": {
+            "image": "shopify:\/\/shop_images\/Desktop_Banner_1.jpg",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
@@ -42,7 +60,11 @@
       },
       "block_order": [
         "slide_WYwHRR",
-        "slide_nc4cKa"
+        "slide_nc4cKa",
+        "slide_VdPt3e"
+      ],
+      "custom_css": [
+        ".slideshow__slide{height:600px;}"
       ],
       "settings": {
         "layout": "full_bleed",
@@ -64,23 +86,23 @@
             "collection": "engraved-charm-heart-necklace"
           }
         },
-        "featured_collection_CfcCTm": {
-          "type": "featured_collection",
-          "settings": {
-            "collection": "customize-name-necklace"
-          }
-        },
         "featured_collection_nztbLN": {
           "type": "featured_collection",
           "settings": {
             "collection": "personalized-bracelet-for-men"
           }
+        },
+        "featured_collection_CfcCTm": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "customize-name-necklace"
+          }
         }
       },
       "block_order": [
         "featured_collection_mmiixt",
-        "featured_collection_CfcCTm",
-        "featured_collection_nztbLN"
+        "featured_collection_nztbLN",
+        "featured_collection_CfcCTm"
       ],
       "settings": {
         "title": "SHOP PERSONALIZED",
@@ -116,7 +138,7 @@
         "show_secondary_image": true,
         "show_vendor": false,
         "show_rating": false,
-        "quick_add": "none",
+        "quick_add": "standard",
         "columns_mobile": "2",
         "swipe_on_mobile": false,
         "padding_top": 44,
@@ -129,12 +151,12 @@
         "row_6KAzGc": {
           "type": "row",
           "settings": {
-            "image": "shopify:\/\/shop_images\/bright-silver-pendant-background-elegance-precious.jpg",
+            "image": "shopify:\/\/shop_images\/Single_Banner_-_Copy.jpg",
             "caption": "",
             "heading": "WELCOME TO RAKABOOk JEWELS",
             "text": "<p>Our <strong>brand <\/strong>is a rising star in the entrepreneurial business. When our founder started, his passion for entrepreneurship led him to find the best way to share these products with the world. Thanks to this vision, now My<strong> RAKABOOK JEWELS<\/strong> can offer you the world's trendiest jewelry that can express, inspire while adding a fashion statement.<\/p>",
             "button_label": "About Ua",
-            "button_link": ""
+            "button_link": "#"
           }
         }
       },
@@ -163,7 +185,7 @@
         "column_KkXR4Y": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Him_1_-min_ac277476-2d9e-4b01-bb41-6fc7daa29a44.jpg",
+            "image": "shopify:\/\/shop_images\/Model_Banner_Him.jpg",
             "title": "",
             "text": "",
             "imgurl": "shopify:\/\/collections\/him",
@@ -174,7 +196,7 @@
         "column_VpKPNi": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Her_1_-min_23a6de8f-731f-4c59-9ce9-a490741eabf3.jpg",
+            "image": "shopify:\/\/shop_images\/Model_Banner_Her.jpg",
             "title": "",
             "text": "",
             "imgurl": "shopify:\/\/collections\/her",
@@ -187,9 +209,7 @@
         "column_KkXR4Y",
         "column_VpKPNi"
       ],
-      "custom_css": [
-
-      ],
+      "custom_css": [],
       "settings": {
         "title": "Choose by Recipient",
         "heading_size": "h2",
@@ -275,7 +295,7 @@
         "button_label": "",
         "button_link": "",
         "color_scheme": "",
-        "columns_mobile": "1",
+        "columns_mobile": "2",
         "swipe_on_mobile": false,
         "padding_top": 36,
         "padding_bottom": 36
@@ -287,7 +307,7 @@
         "title": "Featured products",
         "heading_size": "h2",
         "description": "",
-        "show_description": false,
+        "show_description": true,
         "description_style": "body",
         "collection": "all",
         "products_to_show": 8,
@@ -315,7 +335,7 @@
         "column_MNPrbf": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Diwali_1_-min.webp",
+            "image": "shopify:\/\/shop_images\/Collection_Banner_4Grid_1_Festival_gift.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -326,7 +346,7 @@
         "column_Vap4fb": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Anniversary_1_-min_638bcfb8-72a8-46b6-8dec-294df82d84bc.webp",
+            "image": "shopify:\/\/shop_images\/Collection_Banner_4Grid_2_Anniversary_gift.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -337,7 +357,7 @@
         "column_eztdXw": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Birthday_1_-min_742177db-2b0c-471c-ab94-346c6b3cd00d.webp",
+            "image": "shopify:\/\/shop_images\/Collection_Banner_4Grid_3_Birthday_Gift.jpg",
             "title": "",
             "text": "",
             "imgurl": "",
@@ -348,7 +368,7 @@
         "column_X76JAF": {
           "type": "column",
           "settings": {
-            "image": "shopify:\/\/shop_images\/Most_Gifted_1_-min_39e86c1d-f098-4cae-87a2-6522b3de8d70.webp",
+            "image": "shopify:\/\/shop_images\/Collection_Banner_4Grid_4_Most_Gifted.jpg",
             "title": "",
             "text": "",
             "imgurl": "",

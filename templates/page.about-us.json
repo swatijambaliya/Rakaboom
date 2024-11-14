@@ -182,39 +182,40 @@
         "padding_bottom": 0
       }
     },
-    "multicolumn_HmnDCw": {
-      "type": "multicolumn",
+    "sarvish_bloke_PDXFyr": {
+      "type": "sarvish-bloke",
       "blocks": {
-        "column_xQbKTE": {
-          "type": "column",
+        "block_rFAhkx": {
+          "type": "block",
           "settings": {
-            "title": "Free Shipping",
-            "text": "<p>Free Delivery above order of Rs. 1000.<\/p>",
-            "imgurl": "",
-            "link_label": "",
-            "link": ""
+            "imhpic": "shopify:\/\/shop_images\/Frame.svg",
+            "hedigtext": "inline-richtext",
+            "subtext": "Free Delivery above order of Rs. 1000."
+          }
+        },
+        "block_jdqbb9": {
+          "type": "block",
+          "settings": {
+            "imhpic": "shopify:\/\/shop_images\/Frame_2.svg",
+            "hedigtext": "inline-richtext",
+            "subtext": "Free Delivery above order of Rs. 1000."
+          }
+        },
+        "block_yiLr4c": {
+          "type": "block",
+          "settings": {
+            "imhpic": "shopify:\/\/shop_images\/Frame_1.svg",
+            "hedigtext": "inline-richtext",
+            "subtext": "Free Delivery above order of Rs. 1000."
           }
         }
       },
       "block_order": [
-        "column_xQbKTE"
+        "block_rFAhkx",
+        "block_jdqbb9",
+        "block_yiLr4c"
       ],
-      "settings": {
-        "title": "Multicolumn",
-        "heading_size": "h1",
-        "image_width": "full",
-        "image_ratio": "adapt",
-        "columns_desktop": 3,
-        "column_alignment": "left",
-        "background_style": "primary",
-        "button_label": "Button label",
-        "button_link": "",
-        "color_scheme": "",
-        "columns_mobile": "1",
-        "swipe_on_mobile": false,
-        "padding_top": 36,
-        "padding_bottom": 36
-      }
+      "settings": {}
     }
   },
   "order": [
@@ -223,6 +224,6 @@
     "rich_text_7DU4de",
     "image_with_text_zVMWcg",
     "image_with_text_C8aUmG",
-    "multicolumn_HmnDCw"
+    "sarvish_bloke_PDXFyr"
   ]
 }

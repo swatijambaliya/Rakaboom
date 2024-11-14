@@ -1,0 +1,71 @@
+<style>
+  .pading50{
+    padding:50px 0;
+  }
+  .img_block{
+    width:60px;
+    height:60px;
+  }
+  .m_0{
+    margin:0;
+  }
+</style>
+
+<div class="pading50">
+  <div class="page-width">
+    <div class="grid grid--1-col-tablet-down grid--3-col-desktop ">
+      {% for block in section.blocks %}
+        <div class="multicolumn-list__item grid__item">
+          <div class="multicolumn-card content-container">
+            <img src="{{ block.settings.imhpic | image_url }}" class="img_block" loading="lazy">
+          </div>
+          <div class="multicolumn-card__info">
+            <h3 class="inline-richtext">{{ block.settings.hedigtext }}</h3>
+            <p class="rte">{{ block.settings.subtext }}</p>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+
+
+
+{% schema %}
+  {
+    "name": "Block_wrap_link",
+    "settings": [],
+    "blocks": [
+      {
+        "type": "block",
+        "name" : "block",
+        "settings": [
+          {
+            "type": "image_picker",
+            "id": "imhpic",
+            "label": "Images"
+          },
+          {
+            "type": "text",
+            "id": "hedigtext",
+            "label": "Heding",
+            "default":"inline-richtext"
+          },
+          {
+            "type": "text",
+            "id": "subtext",
+            "label": "Sub Text",
+            "default":"Free Delivery above order of Rs. 1000."
+          }
+        ]
+      }
+    ],
+    "presets": [
+      {
+        "name": "Sarvish Block"
+      }
+    ]
+  }
+  
+{% endschema %}

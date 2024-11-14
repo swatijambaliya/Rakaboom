@@ -10,7 +10,8 @@
           "settings": {
             "image": "shopify:\/\/shop_images\/logo_4.png",
             "image_width": 210,
-            "alignment": "center"
+            "alignment": "",
+            "imgtex": "<p><strong>Address : <\/strong>Third Floor, Magnum Vista, Raghuvanahalli, Bangalore 560062<\/p><p><strong>Whatsapp : <\/strong>91+ 00000 00000<\/p><p><strong>Email :<\/strong> rakaboom@gmail.com<\/p>"
           }
         },
         "link_list_ywaefT": {
@@ -31,7 +32,7 @@
           "type": "text",
           "settings": {
             "heading": "<strong>Contact us<\/strong>",
-            "subtext": "<p><strong>Whatsapp : <\/strong>91+ 00000 00000<\/p><p><strong>Email :<\/strong> rakaboom@gmail.com<\/p><p><strong>Address : <\/strong>Third Floor, Magnum Vista, Raghuvanahalli, Bangalore 560062<\/p>"
+            "subtext": "<p><strong>Address : <\/strong>Third Floor, Magnum Vista, Raghuvanahalli, Bangalore 560062<\/p><p><strong>Whatsapp : <\/strong>91+ 00000 00000<\/p><p><strong>Email :<\/strong> rakaboom@gmail.com<\/p>"
           }
         }
       },
