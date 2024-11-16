@@ -87,6 +87,18 @@
             "image_ratio": "square",
             "enable_quick_add": false
           }
+        },
+        "icon_with_text_9nTdXJ": {
+          "type": "icon-with-text",
+          "settings": {
+            "layout": "horizontal",
+            "icon_1": "check_mark",
+            "heading_1": "Secured payments",
+            "icon_2": "return",
+            "heading_2": "No Return",
+            "icon_3": "truck",
+            "heading_3": "Free Shipping"
+          }
         }
       },
       "block_order": [
@@ -100,7 +112,8 @@
         "vendor",
         "description",
         "share",
-        "complementary_fRE4q3"
+        "complementary_fRE4q3",
+        "icon_with_text_9nTdXJ"
       ],
       "settings": {
         "enable_sticky_info": true,
@@ -121,7 +134,7 @@
     "related-products": {
       "type": "related-products",
       "custom_css": [
-        "h2{text-align: center}"
+        "h2 {text-align: center;}"
       ],
       "settings": {
         "heading": "You may also like",
