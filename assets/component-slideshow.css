@@ -201,12 +201,12 @@ slideshow-component:not(.page-width) .slider-buttons {
 }
 @media screen and (min-width: 768px){
   .slideshow_mobile{
-      display: none;
+      display: none !important;
   }
 }
 @media screen and (max-width: 767px){
   .slideshow_desktop{
-      display: none;
+      display: none !important;
   }
 }
 
