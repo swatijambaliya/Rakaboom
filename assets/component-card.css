@@ -344,6 +344,7 @@
     padding: 10px;
     background: #ffffff29;
    text-align:center; 
+  backdrop-filter: blur(10px)
 }
 
 .card--standard.card--text a::after,
