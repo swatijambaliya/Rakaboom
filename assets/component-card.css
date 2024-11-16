@@ -343,6 +343,7 @@
     max-width: 60%;
     padding: 10px;
     background: #ffffff29;
+   text-align:center; 
 }
 
 .card--standard.card--text a::after,
