@@ -53,7 +53,8 @@
         "slide_VdPt3e": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Desktop_Banner_1.jpg",
+            "image": "shopify://shop_images/Desktop_Banner_1_a16e42fc-c0a9-4e2d-ab7e-ace85fdd79da.jpg",
+            "mobile_image": "shopify://shop_images/Mobile_Banner_1_26ced2a2-7edb-4815-9798-7bd545aedc4d.jpg",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
