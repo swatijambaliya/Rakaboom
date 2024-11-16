@@ -337,10 +337,10 @@
 .card--card.card--media > .card__content {
   margin-top: calc(0rem - var(--image-padding));
     position: absolute;
-    
-  bottom: 20%;
+    top: unset;
+  bottom: 00%;
     left: 50%;
-    transform: translate(-50%, -0%);
+    transform: translate(-50%, -20%);
     max-width: 65%;
     padding: 10px;
     background: #ffffff29;
