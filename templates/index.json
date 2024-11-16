@@ -130,7 +130,7 @@
     "featured_collection": {
       "type": "featured-collection",
       "custom_css": [
-        "h2{text-align: center;}"
+        "h2 {text-align: center;}"
       ],
       "settings": {
         "title": "Featured products",
@@ -242,6 +242,9 @@
     },
     "featured_collection_gGaYqn": {
       "type": "featured-collection",
+      "custom_css": [
+        "h2{text-align: center;}"
+      ],
       "settings": {
         "title": "Featured products",
         "heading_size": "h2",
