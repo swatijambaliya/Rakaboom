@@ -1269,6 +1269,7 @@ if (!customElements.get('bulk-add')) {
 }
 document.addEventListener('DOMContentLoaded', function() {
   if(document.querySelector('body').classList.contains('product_product')){
+     document.querySelector('[data-product-media]').insertAdjacentHTML('beforeend',  `<span></span>`)
     document.querySelector('.block__custom-field input').addEventListener('keydown', function(e){
       console.log(e)
       document.querySelector('[data-product-media] span').text = document.querySelector('.block__custom-field input').value;
