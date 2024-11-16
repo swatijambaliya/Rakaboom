@@ -75,9 +75,7 @@
         "slide_nc4cKa",
         "slide_VdPt3e"
       ],
-      "custom_css": [
-        ".slideshow__slide {height: 600px;}"
-      ],
+      "custom_css": [],
       "settings": {
         "layout": "full_bleed",
         "slide_height": "adapt_image",
