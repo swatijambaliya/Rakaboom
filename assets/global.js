@@ -1272,7 +1272,7 @@ document.addEventListener('DOMContentLoaded', function() {
      document.querySelector('[data-product-media]').insertAdjacentHTML('beforeend',  `<span></span>`)
     document.querySelector('.block__custom-field input').addEventListener('keydown', function(e){
       console.log(e)
-      document.querySelector('[data-product-media] span').text = document.querySelector('.block__custom-field input').value;
+      document.querySelector('[data-product-media] span').innerHTML = document.querySelector('.block__custom-field input').value;
       document.getElementById('block__input-name').value =  document.querySelector('.block__custom-field input').value;
     })
   }
