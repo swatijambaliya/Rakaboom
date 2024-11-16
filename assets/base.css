@@ -3623,6 +3623,7 @@ div[data-product-media] span{
   font-size: 45px;
   font-weight: 500;
   color: #f8e38c;
+  font-style: italic; 
 }
 .block__custom-field input:focus-visible{
   box-shadow: unset;
