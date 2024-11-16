@@ -2995,6 +2995,9 @@ details-disclosure > details {
   .content-container--full-width-mobile:after {
     display: none;
   }
+  .badge{
+    font-size: 10px; 
+  }
 }
 
 .global-media-settings {
