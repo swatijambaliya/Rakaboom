@@ -1268,7 +1268,7 @@ if (!customElements.get('bulk-add')) {
   customElements.define('bulk-add', BulkAdd);
 }
 document.addEventListener('DOMContentLoaded', function() {
-  if(document.querySelector('body').classList.contains('product')){
+  if(document.querySelector('body').classList.contains('product_product')){
     document.querySelector('.block__custom-field input').addEventListener('keydown', function(e){
       console.log(e)
       document.querySelector('[data-product-media] span').innerHTML = document.querySelector('.block__custom-field input').value;
@@ -1276,6 +1276,7 @@ document.addEventListener('DOMContentLoaded', function() {
     })
   }
 });
+
 
 
 $(document).on('click', '.yml-atc-button', function(e){
