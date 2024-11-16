@@ -120,6 +120,9 @@
     },
     "related-products": {
       "type": "related-products",
+      "custom_css": [
+        "h2{text-align: center}"
+      ],
       "settings": {
         "heading": "You may also like",
         "heading_size": "h2",
