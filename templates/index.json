@@ -93,6 +93,7 @@
         "featured_collection_mmiixt": {
           "type": "featured_collection",
           "settings": {
+            "collection_image": "shopify://shop_images/Collection_Banner_3Grid_2_Without_text_f2ff7030-82ca-401a-b508-e71ccd3ed848.jpg",
             "collection": "engraved-charm-heart-necklace"
           }
         },
@@ -348,7 +349,7 @@
     "featured_collection_J3VdYx": {
       "type": "featured-collection",
       "custom_css": [
-        "h2{text-align: center;}"
+        "h2 {text-align: center;}"
       ],
       "settings": {
         "title": "Featured products",
