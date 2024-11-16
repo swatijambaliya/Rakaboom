@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
@@ -5,13 +14,11 @@
       "blocks": {
         "title": {
           "type": "title",
-          "settings": {
-          }
+          "settings": {}
         },
         "price": {
           "type": "price",
-          "settings": {
-          }
+          "settings": {}
         },
         "variant_picker": {
           "type": "variant_picker",
@@ -22,14 +29,12 @@
         },
         "custom_field_7RBDEa": {
           "type": "custom_field",
-          "settings": {
-          }
+          "settings": {}
         },
         "quantity_selector": {
           "type": "quantity_selector",
           "disabled": true,
-          "settings": {
-          }
+          "settings": {}
         },
         "buy_buttons": {
           "type": "buy_buttons",
@@ -42,26 +47,26 @@
           "type": "offer_block",
           "settings": {
             "offer_code1": "FLAT200",
-            "offer_details1": "<p>Valid on orders above Rs. 1799<\/p>",
+            "offer_details1": "<p>Valid on orders above Rs. 1799</p>",
             "offer_code2": "FLAT300",
-            "offer_details2": "<p>Valid on orders above Rs. 2700<\/p>",
+            "offer_details2": "<p>Valid on orders above Rs. 2700</p>",
             "offer_code3": "COMBO50",
-            "offer_details3": "<p>Buy 2 get 3rd at 50% OFF<\/p>",
+            "offer_details3": "<p>Buy 2 get 3rd at 50% OFF</p>",
             "offer_code4": "LOVE",
-            "offer_details4": "<p>15% OFF above Rs. 3500<\/p>"
+            "offer_details4": "<p>15% OFF above Rs. 3500</p>"
           }
         },
         "vendor": {
           "type": "text",
+          "disabled": true,
           "settings": {
-            "text": "<strong>Description<\/strong>",
+            "text": "<strong>Description</strong>",
             "text_style": "body"
           }
         },
         "description": {
           "type": "description",
-          "settings": {
-          }
+          "settings": {}
         },
         "share": {
           "type": "share",
