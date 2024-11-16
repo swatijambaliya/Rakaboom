@@ -2,6 +2,7 @@
 {{ 'component-slider.css' | asset_url | stylesheet_tag }}
 {{ 'component-slideshow.css' | asset_url | stylesheet_tag }}
 {{  section.blocks.first.settings.mobile_image }} ++++
+{{  section.blocks.first.settings.image }} --
 {%- if section.settings.slide_height == 'adapt_image' -%}
   {%- style -%}
     @media screen and (max-width: 749px) {
