@@ -34,7 +34,8 @@
         "slide_nc4cKa": {
           "type": "slide",
           "settings": {
-            "image": "shopify://shop_images/Desktop_Banner_3.jpg",
+            "image": "shopify://shop_images/Desktop_Banner_3_b6d29a29-855b-4d73-a744-477ed5938a68.jpg",
+            "mobile_image": "shopify://shop_images/Mobile_Banner_3_9fa7b434-8939-4e4e-8547-18c0e2df912d.jpg",
             "heading": "",
             "heading_size": "h1",
             "subheading": "",
