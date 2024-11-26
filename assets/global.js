@@ -1270,7 +1270,7 @@ if (!customElements.get('bulk-add')) {
 document.addEventListener('DOMContentLoaded', function() {
   if(document.querySelector('body').classList.contains('product_product')){
      document.querySelector('[data-product-media]').insertAdjacentHTML('beforeend',  `<span></span>`)
-    document.querySelector('.block__custom-field input').addEventListener('keydown', function(e){
+    document.querySelector('.block__custom-field input').addEventListener('keyup', function(e){
       console.log(e)
       document.querySelector('[data-product-media] span').innerHTML = document.querySelector('.block__custom-field input').value;
       document.getElementById('block__input-name').value =  document.querySelector('.block__custom-field input').value;
