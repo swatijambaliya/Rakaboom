@@ -43,7 +43,7 @@
           %}
         </fieldset>
       {%- elsif picker_type == 'button' -%}
-        <fieldset class="js product-form__input product-form__input--pill {% if option.name contains 'metal' %}js_input_{{ option.name }}{% endif %}"> 
+        <fieldset class="js product-form__input product-form__input--pill {% if option.name contains 'Metal' %}js_input_{{ option.name }}{% endif %}"> 
           <legend class="form__label">{{ option.name }}</legend>
           {% render 'product-variant-options',
             product: product,
