@@ -3697,7 +3697,7 @@ div[data-product-media] span{
     margin-top: 10px;
   }
 }
-.product_product .price-item--sale{
+.product_product .product__info-wrapper .price-item--sale{
   font-weight: 500;
   font-size: 25px;
 }
