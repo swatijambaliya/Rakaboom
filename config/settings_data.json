@@ -126,7 +126,7 @@
     "show_vendor": false,
     "show_cart_note": false,
     "cart_drawer_collection": "",
-    "upsell": "upsell-products",
+    "upsell": "best-seller",
     "cart_color_scheme": "scheme-1",
     "sections": {
       "main-password-header": {
