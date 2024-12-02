@@ -59,7 +59,7 @@
         "vendor": {
           "type": "text",
           "settings": {
-            "text": "<strong>Description</strong>",
+            "text": "<strong>DESCRIPTION</strong>",
             "text_style": "subtitle"
           }
         },
