@@ -94,9 +94,7 @@
     <label for="{{ input_id }}">
       {% assign value_label = value |  downcase %}
       {% if input_name contains 'Metal' %}
-        fgfhf
-      {% endif %}
-      {% if value_label == 'gold' %}
+        {% if value_label == 'gold' %}
         <div>
           <span class="block__variant-image">
            <img src="https://cdn.shopify.com/s/files/1/0884/7409/1886/files/Gold.jpg?v=1729531953" alt="Gold">
@@ -119,8 +117,11 @@
             </span>
           </div>
       {% endif %}
-        {% comment %} {{ value -}}
-        {{ label_unavailable }} {% endcomment %}
+        {% else %}
+       {{ value -}}
+        {{ label_unavailable }} 
+        
+      {% endif %}
     </label>
   {%- elsif picker_type == 'dropdown' or picker_type == 'swatch_dropdown' -%}
     <option
