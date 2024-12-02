@@ -3776,6 +3776,7 @@ div[data-product-media] span{
 }
 .cart-yml-prd-atc {
   min-width: 118px;
+  margin-top: auto;
 }
 .cart-yml-prd-atc button {
   font-size: 12px;
