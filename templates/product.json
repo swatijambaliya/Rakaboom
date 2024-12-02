@@ -58,7 +58,6 @@
         },
         "vendor": {
           "type": "text",
-          "disabled": true,
           "settings": {
             "text": "<strong>Description</strong>",
             "text_style": "body"
