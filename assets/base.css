@@ -3647,11 +3647,11 @@ div[data-product-media] span{
 .block__variant-image img{
   width: 100%;
 }
-.product-form__input--pill input[type=radio]:checked+label{
+.product-form__input--pill.js_input_Metal input[type=radio]:checked+label{
   border-color:  rgb(0, 0, 0);
   background-color: unset !important;
 }
-.product-form__input--pill input[type=radio]+label{
+.product-form__input--pill.js_input_Metal input[type=radio]+label{
   padding: 5px !important;
   line-height: 0.7;
 }
