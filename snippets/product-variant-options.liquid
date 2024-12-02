@@ -93,7 +93,9 @@
     >
     <label for="{{ input_id }}">
       {% assign value_label = value |  downcase %}
-      {{  input_name }}
+      {% if input_name contains 'Metal' %}
+        fgfhf
+      {% endif %}
       {% if value_label == 'gold' %}
         <div>
           <span class="block__variant-image">
