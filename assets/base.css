@@ -3674,13 +3674,13 @@ div[data-product-media] span{
 .block__variant-image:hover span{
   display: inline-block;
 }
-.product-form__input--pill input[type=radio]+label:hover{
+.product-form__input--pill.js_input_Metal input[type=radio]+label:hover{
   border-color: transparent;
 }
-.product-form__input--pill input[type=radio]:checked+label > .block__variant-image {
+.product-form__input--pill.js_input_Metal input[type=radio]:checked+label > .block__variant-image {
   border: 1px solid black;
 }
-.product-form__input--pill input[type=radio]+label:hover > .block__variant-image{
+.product-form__input--pill.js_input_Metal input[type=radio]+label:hover > .block__variant-image{
   border: 1px solid black;
 }
 .product__title h1{
