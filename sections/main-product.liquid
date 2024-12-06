@@ -208,6 +208,7 @@
                   {{- product.selected_or_first_available_variant.sku -}}
                 </p>
               {%- when 'custom_liquid' -%}
+              {{  product.metafields.custom.custom_field }} =++
                 {% if product.metafields.custom.custom_field == true %}
                                   {{ block.settings.custom_liquid }}
                   {%  endif %}
