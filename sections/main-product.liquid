@@ -208,10 +208,8 @@
                   {{- product.selected_or_first_available_variant.sku -}}
                 </p>
               {%- when 'custom_liquid' -%}
-              {{  product.metafields.custom.custom_field }} =++
-                {% if product.metafields.custom.custom_field == true %}
+             
                                   {{ block.settings.custom_liquid }}
-                  {%  endif %}
                {% when 'offer_block' %}
                 {% render 'store-offer', block: block %}
               {%- when 'collapsible_tab' -%}
@@ -471,6 +469,9 @@
 
               
                 {% when 'custom_field' %}
+               {{  product.metafields.custom.custom_field }} =++
+                {% if product.metafields.custom.custom_field == true %}
+                  {%  endif %}
                   {% assign product_type = product.type |  downcase %}
                     {% if product_type == 'necklace' or product_type == 'neclace and pendant' or product_type == 'pendant' %}
                       {% render 'custom-field', block: block %} 
