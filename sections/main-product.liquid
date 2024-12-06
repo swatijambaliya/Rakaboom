@@ -469,14 +469,9 @@
 
               
                 {% when 'custom_field' %}
-               {{  product.metafields.custom.custom_field }} =++
                 {% if product.metafields.custom.custom_field == true %}
-                  {%  endif %}
-                  {% assign product_type = product.type |  downcase %}
-                    {% if product_type == 'necklace' or product_type == 'neclace and pendant' or product_type == 'pendant' %}
                       {% render 'custom-field', block: block %} 
-                  {% endif %}
-
+                  {%  endif %}
               {%- when 'buy_buttons' -%}
                 {%- render 'buy-buttons',
                   block: block,
