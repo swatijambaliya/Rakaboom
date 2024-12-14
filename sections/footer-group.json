@@ -19,14 +19,15 @@
           "settings": {
             "image": "shopify://shop_images/logo_4.png",
             "image_width": 210,
-            "alignment": ""
+            "alignment": "",
+            "imgtex": ""
           }
         },
         "link_list_ywaefT": {
           "type": "link_list",
           "settings": {
             "heading": "<strong>Quick links</strong>",
-            "menu": "footer"
+            "menu": "main-menu"
           }
         },
         "link_list_LCbbEp": {
