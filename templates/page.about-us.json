@@ -156,7 +156,7 @@
         "text_G7P6eD": {
           "type": "text",
           "settings": {
-            "text": "<p>Whether you're looking for a unique gift for a loved one or a special piece of jewellery for yourself, our collection of personalized name jewellery is sure to delight. Browse our website to find the perfect piece for you, and don't hesitate to contact us with any questions or special requests.</p>",
+            "text": "<p>Whether you're looking for a unique gift for a loved one or a special piece of jewellery for yourself, our collection of personalized name jewellery is sure to delight. Browse our website to find the perfect piece for you, and don't<br/>hesitate to contact us with any questions or special requests.</p>",
             "text_style": "body"
           }
         },
