@@ -30,7 +30,7 @@
         "text_NKHiXK": {
           "type": "text",
           "settings": {
-            "text": "<p>Welcome to our website, where we offer a beautiful and unique collection of personalized name jewellery. Our mission is to provide you with a one-of-a-kind piece of jewellery that is as special and unique as you are.<\/p>",
+            "text": "<p>Welcome to our website, where we offer a beautiful and unique collection of personalized name jewellery. Our mission is to provide you with a one-of-a-kind piece of jewellery that is as special and unique as you are</p>",
             "text_style": "body"
           }
         },
@@ -50,7 +50,7 @@
         "button_jqP8gU"
       ],
       "settings": {
-        "image": "shopify:\/\/shop_images\/2_2.jpg",
+        "image": "shopify://shop_images/2_2.jpg",
         "height": "adapt",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -78,7 +78,7 @@
         "text_gCGi9j": {
           "type": "text",
           "settings": {
-            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.<\/p>"
+            "text": "<p>Share information about your brand with your customers. Describe a product, make announcements, or welcome customers to your store.</p>"
           }
         }
       },
@@ -108,7 +108,7 @@
         "text_jPJTre": {
           "type": "text",
           "settings": {
-            "text": "<p>At our website, we understand that jewellery is more than just an accessory – it's a reflection of your personal style and a way to express your individuality. That's why we offer a wide variety of personalized name jewellery, including necklaces, bracelets, earrings, and more. Each piece is custom-made to your specifications, ensuring that your jewellery is truly one-of-a-kind.<\/p>",
+            "text": "<p>At our website, we understand that jewellery is more than just an accessory – it's a reflection of your personal style and a way to express your individuality. That's why we offer a wide variety of personalized name jewellery, including necklaces, bracelets, earrings, and more. Each piece is custom-made to your specifications, ensuring that your jewellery is truly one-of-a-kind.</p>",
             "text_style": "body"
           }
         },
@@ -128,7 +128,7 @@
         "button_hhMmcU"
       ],
       "settings": {
-        "image": "shopify:\/\/shop_images\/11-2-480x480.webp",
+        "image": "shopify://shop_images/11-2-480x480.webp",
         "height": "small",
         "desktop_image_width": "medium",
         "layout": "image_first",
@@ -156,7 +156,7 @@
         "text_G7P6eD": {
           "type": "text",
           "settings": {
-            "text": "<p>At our website, we understand that jewellery is more than just an accessory – it's a reflection of your personal style and a way to express your individuality. That's why we offer a wide variety of personalized name jewellery, including necklaces, bracelets, earrings, and more. Each piece is custom-made to your specifications, ensuring that your jewellery is truly one-of-a-kind.<\/p>",
+            "text": "<p>At our website, we understand that jewellery is more than just an accessory – it's a reflection of your personal style and a way to express your individuality. That's why we offer a wide variety of personalized name jewellery, including necklaces, bracelets, earrings, and more. Each piece is custom-made to your specifications, ensuring that your jewellery is truly one-of-a-kind.</p>",
             "text_style": "body"
           }
         },
@@ -176,7 +176,7 @@
         "button_xmPQXR"
       ],
       "settings": {
-        "image": "shopify:\/\/shop_images\/angel-wi3.jpg",
+        "image": "shopify://shop_images/angel-wi3.jpg",
         "height": "small",
         "desktop_image_width": "medium",
         "layout": "text_first",
@@ -197,7 +197,7 @@
         "block_rFAhkx": {
           "type": "block",
           "settings": {
-            "imhpic": "shopify:\/\/shop_images\/Frame.svg",
+            "imhpic": "shopify://shop_images/Frame.svg",
             "hedigtext": "inline-richtext",
             "subtext": "Free Delivery above order of Rs. 1000."
           }
@@ -205,7 +205,7 @@
         "block_jdqbb9": {
           "type": "block",
           "settings": {
-            "imhpic": "shopify:\/\/shop_images\/Frame_2.svg",
+            "imhpic": "shopify://shop_images/Frame_2.svg",
             "hedigtext": "inline-richtext",
             "subtext": "Free Delivery above order of Rs. 1000."
           }
@@ -213,7 +213,7 @@
         "block_yiLr4c": {
           "type": "block",
           "settings": {
-            "imhpic": "shopify:\/\/shop_images\/Frame_1.svg",
+            "imhpic": "shopify://shop_images/Frame_1.svg",
             "hedigtext": "inline-richtext",
             "subtext": "Free Delivery above order of Rs. 1000."
           }
