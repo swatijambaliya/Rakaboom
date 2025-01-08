@@ -108,7 +108,7 @@
           "type": "featured_collection",
           "settings": {
             "collection_image": "shopify://shop_images/Collection_Banner_3Grid_3_Car_keychain.png",
-            "collection": "customize-name-necklace"
+            "collection": "car-keychain"
           }
         }
       },
